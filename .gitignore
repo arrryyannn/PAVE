@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Secrets
+.env
+server/.env
+
+# Local submission data
+data/waitlist-submissions.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
